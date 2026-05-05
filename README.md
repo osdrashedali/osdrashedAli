@@ -6,42 +6,33 @@
 
 ---
 
-## 🧠 About Me
-- 🔭 I’m currently working on Web Development  
-- 🌱 Learning new technologies every day  
-- ⚡ Love coding & building cool stuff  
+🌟 About Me
+💻 I am a Frontend Developer who loves building clean, modern, and user-friendly web applications.
+✨ I focus on writing simple, efficient, and scalable code.
+🚀 I enjoy turning ideas into real-world projects. 
 
 ---
 
-## 🚀 Tech Stack
+## 🛠️ Tech Stack
 
-![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
-![CSS](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,c,cpp,mysql,python,nodejs,react&theme=dark" />
+</p>
+
+<p align="center">
+
+![HTML](https://img.shields.io/badge/HTML5-orange?style=for-the-badge\&logo=html5)
+![C](https://img.shields.io/badge/C-blue?style=for-the-badge\&logo=c)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus)
+![MySQL](https://img.shields.io/badge/MySQL-darkblue?style=for-the-badge\&logo=mysql)
+![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge\&logo=python)
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge\&logo=node.js)
+![React](https://img.shields.io/badge/React-black?style=for-the-badge\&logo=react)
+
+</p>
 
 
----
 
-## 📊 GitHub Stats
-
-![Rashed's GitHub stats](https://github-readme-stats.vercel.app/api?username=osdrashedali&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=osdrashedali&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com/?user=osdrashedali&theme=tokyonight)
-
----
-
-## 🚀 Projects
-
-- 🔗 [Project 1](https://github.com/osdrashedali/project1)
-- 🔗 [Project 2](https://github.com/osdrashedali/project2)
-
----
 
 ## 📫 Connect with me
 
