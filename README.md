@@ -69,37 +69,7 @@ const rashed = {
 
 ---
 
-## 🏆 Achievements
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=osdrashedAli&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=osdrashedAli&bg_color=0d1117&color=00f7ff&line=2c5364&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/osdrashedAli/Dynamic-Ecommerce-Site">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=osdrashedAli&repo=Dynamic-Ecommerce-Site&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Dynamic Ecommerce Site" />
-</a>
-
-</div>
-
----
 
 ## 📫 Connect With Me
 
